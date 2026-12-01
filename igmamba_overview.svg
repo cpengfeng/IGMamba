@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" width="1100" height="360">
+<rect width="1100" height="360" rx="24" fill="#f7fafc"/>
+<text x="36" y="46" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#17324d">IGMamba · Local–global feature modeling</text>
+<text x="36" y="72" font-family="Arial, sans-serif" font-size="14" fill="#6b7c8d">Conceptual overview (not the full published network schematic)</text>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7296b7"/></marker></defs>
+<rect x="34" y="145" width="145" height="85" rx="14" fill="#ffffff" stroke="#cfdce8" stroke-width="2"/>
+<text x="106.5" y="182.5" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#19334d">Input</text>
+<text x="106.5" y="206.5" font-family="Arial, sans-serif" font-size="12.5" text-anchor="middle" fill="#536a80">Biomedical image</text>
+<rect x="253" y="102" width="225" height="86" rx="14" fill="#e9f3fb" stroke="#99c3e3" stroke-width="2"/>
+<text x="365.5" y="140.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#19334d">IEAD</text>
+<text x="365.5" y="164.0" font-family="Arial, sans-serif" font-size="12.5" text-anchor="middle" fill="#536a80">Multi-scale local features</text>
+<rect x="253" y="210" width="225" height="86" rx="14" fill="#eaf6f4" stroke="#9dd2c8" stroke-width="2"/>
+<text x="365.5" y="248.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#19334d">Vision Mamba</text>
+<text x="365.5" y="272.0" font-family="Arial, sans-serif" font-size="12.5" text-anchor="middle" fill="#536a80">Long-range context</text>
+<rect x="558" y="145" width="145" height="85" rx="14" fill="#ffffff" stroke="#cfdce8" stroke-width="2"/>
+<text x="630.5" y="182.5" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#19334d">Fusion</text>
+<text x="630.5" y="206.5" font-family="Arial, sans-serif" font-size="12.5" text-anchor="middle" fill="#536a80">Local + global</text>
+<rect x="777" y="145" width="150" height="85" rx="14" fill="#eff0fc" stroke="#bcbdeb" stroke-width="2"/>
+<text x="852.0" y="182.5" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#19334d">Gated Attention</text>
+<text x="852.0" y="206.5" font-family="Arial, sans-serif" font-size="12.5" text-anchor="middle" fill="#536a80">Adaptive refinement</text>
+<rect x="968" y="145" width="100" height="85" rx="14" fill="#eaf5ec" stroke="#b4d7bc" stroke-width="2"/>
+<text x="1018.0" y="182.5" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#19334d">Output</text>
+<text x="1018.0" y="206.5" font-family="Arial, sans-serif" font-size="12.5" text-anchor="middle" fill="#536a80">Segmentation</text>
+<path d="M179 188 L209 188 L209 145 L252 145" fill="none" stroke="#7296b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M209 188 L209 253 L252 253" fill="none" stroke="#7296b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M478 145 L513 145 L513 184 L557 184" fill="none" stroke="#7296b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M478 253 L513 253 L513 192 L557 192" fill="none" stroke="#7296b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M703 187 L776 187" fill="none" stroke="#7296b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M927 187 L967 187" fill="none" stroke="#7296b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+</svg>
